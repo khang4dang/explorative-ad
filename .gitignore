@@ -1,0 +1,73 @@
+# Private study inputs and local reproduction outputs
+/Participants/
+/private/
+/data/
+/outputs/
+**/Metrics/
+**/UnityCapture/
+**/StreamingAssets/[Pp]rofiles/
+**/StreamingAssets/[Pp]rofiles.meta
+**/UserProfile/
+**/UserAudio/
+**/AIAudio/
+**/CapturedImages/
+**/ConversationHistory/
+**/openai-api-key.txt
+/implementation_provenance.md
+/explorative-ad-private-review/
+**/Library/
+**/Temp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/UserSettings/
+**/MemoryCaptures/
+**/Recordings/
+**/BuildReports/
+**/.vs/
+*.apk
+*.aab
+*.unitypackage
+*.sln
+*.csproj
+*.user
+*.suo
+*.pidb
+*.booproj
+*.opendb
+*.VC.db
+.DS_Store
+~$*
+__pycache__/
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.keystore
+*.jks
+*.xlsx
+*.xls
+*.docx
+*.ndjson
+*.jsonl
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.csv
+!**/results/*.csv
+!system/Assets/360 Video/Test panorama.mp4
+!system/Assets/Audio/Test soundtrack.wav
+!system/Assets/Audio/Test description.wav
+!system/Assets/Audio/audio_feedback/Listening tone.wav
+!system/Assets/Audio/audio_feedback/Follow-up tone.wav
+!system/Assets/Audio/audio_feedback/Playback tone.wav

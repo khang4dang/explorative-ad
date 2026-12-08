@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying IUI 2027 paper when using this research artifact."
+title: "Explorative AD research artifact"
+type: software
+authors:
+  - name: "Explorative AD research team"
+repository-code: "https://github.com/khang4dang/explorative-ad"
+preferred-citation:
+  type: conference-paper
+  title: "Explorative AD: Toward Conversational Audio Description for a 360° VR Musical Experience with Blind and Low-Vision Viewers"
+  authors:
+    - family-names: Dang
+      given-names: Khang
+      orcid: "https://orcid.org/0000-0003-3481-497X"
+    - family-names: Shah
+      given-names: Prajwal
+      orcid: "https://orcid.org/0009-0000-3704-2421"
+    - family-names: Lee
+      given-names: Sooyeon
+      orcid: "https://orcid.org/0000-0002-4971-2004"
+  year: 2027
+  collection-title: "ACM Conference on Intelligent User Interfaces (IUI 2027)"
+  notes: "Conditionally accepted."

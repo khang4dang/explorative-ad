@@ -1,0 +1,5 @@
+"ASRMatch","N","Percent","Participants","ManualCorrectionAnnotations","FullyCorrectAnswers","FullyCorrectPercent","CorrectOrPartialPercent","EndToEndFullyCorrect"
+"Exact",96,86.4864864864865,14,2,47,48.9583333333333,75,47
+"Close",6,5.40540540540541,4,6,2,33.3333333333333,50,2
+"Partial",3,2.7027027027027,3,3,1,33.3333333333333,33.3333333333333,0
+"Mismatch",6,5.40540540540541,4,6,3,50,50,0

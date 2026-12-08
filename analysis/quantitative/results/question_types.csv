@@ -1,0 +1,15 @@
+"Code","QuestionType","InteractionRows","PercentOfQueries","IntentAssignments"
+"SCN","Scene overview / summary",27,24.3243243243243,27
+"CNT","Counts (people/objects)",17,15.3153153153153,18
+"ACT","Actions / activities",13,11.7117117117117,13
+"DNC","Dance / choreography",12,10.8108108108108,12
+"IDR","Identity / roles",12,10.8108108108108,12
+"APP","Appearance / attributes",10,9.00900900900901,10
+"SET","Setting / environment",8,7.20720720720721,8
+"COS","Costumes / attire",7,6.30630630630631,7
+"LOC","Spatial layout / positions",7,6.30630630630631,7
+"WHY","Causal / intent",2,1.8018018018018,2
+"MOT","Movement / change over time",1,0.900900900900901,1
+"OBJ","Objects / props",1,0.900900900900901,1
+"MUS","Music / instruments / vocals",0,0,0
+"REL","Relationships / social ties",0,0,0

@@ -1,0 +1,8 @@
+"ErrorCode","ErrorType","Queries","PercentAllQueries"
+"COUNT","Incorrect number",12,10.8108108108108
+"ACT","Incorrect action/activity",11,9.90990990990991
+"ID","Incorrect identity/role",10,9.00900900900901
+"ATTR","Incorrect attribute",7,6.30630630630631
+"UNVERIFIABLE","Claim not checkable from image",7,6.30630630630631
+"HALLUC","Fabricated entity/detail",3,2.7027027027027
+"RECYCLED","Stale information from prior turn",1,0.900900900900901
